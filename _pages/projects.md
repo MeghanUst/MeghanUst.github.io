@@ -5,7 +5,7 @@ permalink: /projects/
 description: A collection of my academic, technical, and interdisciplinary projects.
 nav: true
 nav_order: 3
-display_categories: [Technical, Interdisciplinary]
+display_categories: [Technical, Interdisciplinary/Professional]
 horizontal: false
 ---
 
