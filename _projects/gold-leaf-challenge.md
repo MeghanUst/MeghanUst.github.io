@@ -2,6 +2,7 @@
 layout: page
 title: Gold Leaf Challenge
 description: Senior capstone project focused on sustainability, web development, and data visualization.
+img: assets/img/Gold-Leaf-Challenge-Card-Photo.png
 importance: 1
 category: Technical
 related_publications: false
