@@ -43,6 +43,11 @@ Developed and maintained Excel reports to track the prices of frequently purchas
 
 Excel formulas calculate weekly and semester-to-date price differences, allowing chefs to identify significant price increases and decreases.
 
+#### Project Deliverable
+A redacted version of the Purchasing Report is available to demonstrate what the project looks like.
+
+[Download Example Purchasing Report (Excel)]({{ '/assets/ProjectFiles/Dining Location - Vendor - Pricing Report - Example.xlsx' | relative_url | replace: ' ', '%20' }})
+
 #### Results & Impact
 
 These reports help St. Thomas chefs make more informed purchasing decisions by providing greater visibility into food pricing trends and potential cost-saving opportunities.
@@ -61,6 +66,11 @@ Created a shared Microsoft OneNote notebook by identifying frequently asked ques
 
 Developed step-by-step guides, training materials, and project documentation to help team members navigate their responsibilities and collaborate more effectively.
 
+#### Project Deliverable
+A redacted version of the Purchasing Team Notebook is available to demonstrate its organization, onboarding resources, training documentation, and collaborative features.
+
+[View Purchasing Team Notebook (OneNote)](https://uofstthomasmn-my.sharepoint.com/:o:/g/personal/kott9770_stthomas_edu/cgqUpznq7O0dRLcT5PFdLHw1EgUDW5EtTPTFthzuioTtA5vZeg)
+
 #### Results & Impact
 
 The notebook provides employees with an accessible reference that supports independent problem-solving, promotes consistency across tasks, and encourages knowledge sharing.
@@ -78,6 +88,10 @@ Create a visual representation of the University of St. Thomas Dining Services d
 Used Canva to design an organizational chart that visually organizes department members, their roles, and reporting relationships.
 
 Focused on creating a clear, accessible, and easy-to-navigate resource.
+
+#### Project Deliverable
+
+[View Anonymized Organizational Chart (PDF)]({{ '/assets/ProjectFiles/Organizational Chart - Anonymized.pdf' | relative_url | replace: ' ', '%20' }})
 
 #### Results & Impact
 
@@ -105,6 +119,10 @@ Developed dynamic Excel formulas and comparison tables to calculate:
 - Differences between lunch and dinner attendance
 
 Designed the spreadsheet to update calculations as additional data is entered, reducing the need for manual calculations.
+
+#### Project Deliverable
+
+[Download Meal Swipe Count Analysis (Excel)]({{ '/assets/ProjectFiles/Meal Swipe Counts Fall.xlsx' | relative_url | replace: ' ', '%20' }})
 
 #### Results & Impact
 
