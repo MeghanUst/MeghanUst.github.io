@@ -144,6 +144,26 @@ My experiences have strengthened my ability to:
 
 These experiences have allowed me to grow as both an analyst and a leader while applying my technical and interpersonal skills in a professional environment.
 
+## Professional Reflection: Balancing Independence with Communication
+
+Positive — Initial Approach
+
+As a Purchasing Analyst Student Assistant, I wanted to demonstrate initiative and independence in my daily responsibilities. While processing invoices, I used my best judgment to complete the necessary steps efficiently and accurately.
+
+Negative — Mistake and Accountability
+
+During this process, I stapled and highlighted portions of invoices in a way that did not align with a colleague's expectations. Although these specific expectations had not previously been communicated to me, the situation resulted in a difficult interaction with my colleague.
+
+Upon reflecting on the experience, I recognized that asking clarifying questions about unfamiliar procedures could help prevent misunderstandings and ensure that my work aligned with departmental expectations.
+
+Positive — Learning and Change
+
+I used this experience as an opportunity to improve my communication and approach to unfamiliar responsibilities. Moving forward, I made a greater effort to clarify expectations and ask questions when I was uncertain about a process.
+
+When I transitioned into a leadership role, I also reflected on this experience when supporting other student employees. I wanted to create an environment where team members felt comfortable asking questions, received clear instructions, and were provided with constructive feedback when mistakes occurred.
+
+This experience taught me that effective communication is a shared responsibility. As both an employee and a leader, I have learned the importance of balancing independence with proactive communication, establishing clear expectations, and approaching mistakes as opportunities for learning and professional growth.
+
 ## Skills Developed
 
 - Data analysis
