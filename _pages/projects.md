@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Projects
+title: Projects & Experiences
 permalink: /projects/
-description: A collection of my academic, technical, and interdisciplinary projects.
+description: A collection of my academic projects, technical accomplishments, and interdisciplinary professional experiences.
 nav: true
 nav_order: 3
 display_categories: [Technical, Interdisciplinary/Professional]
