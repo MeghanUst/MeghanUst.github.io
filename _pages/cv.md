@@ -1,12 +1,17 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: Resume
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/Meghan_Kottke_Resume.pdf
-cv_format: rendercv
 description: An overview of my education, professional experience, technical skills, and leadership.
-toc:
-  sidebar: left
 ---
+
+[Download My Resume (PDF)]({{ '/assets/pdf/Meghan-Kottke-Resume.pdf' | relative_url }})
+
+<iframe
+  src="{{ '/assets/pdf/Meghan-Kottke-Resume.pdf' | relative_url }}"
+  width="100%"
+  height="1100px"
+  style="border: none;">
+</iframe>
