@@ -7,10 +7,10 @@ nav_order: 5
 description: An overview of my education, professional experience, technical skills, and leadership.
 ---
 
-[Download My Resume (PDF)]({{ '/assets/pdf/Meghan_Kottke_Resume.pdf' | relative_url }})
+[Download My Resume (PDF)]({{ '/assets/pdf/Resume- 2026.pdf' | relative_url }})
 
 <iframe
-  src="{{ '/assets/pdf/Meghan_Kottke_Resume.pdf' | relative_url }}"
+  src="{{ '/assets/pdf/Resume- 2026.pdf' | relative_url }}"
   width="100%"
   height="1100px"
   style="border: none;"
