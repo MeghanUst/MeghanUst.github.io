@@ -1,81 +1,135 @@
+## Internship Overview
+
+During the summer of 2026, I worked as a Data Engineering Analyst Intern at Securian Financial within the Enterprise Data and Analytics department.
+
+Throughout my internship, I contributed to enterprise data engineering initiatives, gained hands-on experience with cloud-based data platforms, and collaborated with individuals across multiple business and technical teams.
+
+## Internship Objectives
+
+- Apply my computer science and data science education in a professional environment.
+- Develop technical skills in enterprise data engineering and cloud-based technologies.
+- Contribute to projects that address real-world business needs.
+- Strengthen my professional communication, collaboration, and problem-solving skills.
+
+## Technologies & Tools
+
+- SQL
+- Snowflake
+- AWS Redshift
+- StreamSets
+- Apache Airflow
+- Git & GitHub
+- Jira
+
 ---
-layout: page
-title: project 3 with very long name
-description: a project that redirects to another website
-img: assets/img/7.jpg
-redirect: https://www.wikipedia.org/
-importance: 3
-category: work
+
+## Featured Projects
+
+### Project 1 – Redshift to Snowflake Migration
+
+**Objective**
+
+Support the Data Engineering team in its migration from AWS Redshift to Snowflake by developing SQL table structures compatible with the new cloud data platform.
+
+**Implementation**
+
+I worked with existing Redshift SQL table definitions and identified differences between Redshift and Snowflake data types and SQL conventions. I created a data type conversion reference sheet and developed SQL table definitions for Snowflake.
+
+**Project Deliverables**
+
+- Data type conversion reference sheet
+- 43 Snowflake SQL tables
+- 1 Snowflake SQL view
+
+**Results & Impact**
+
+My contributions supported the Data Engineering team's migration efforts and provided documentation to assist with consistent data type conversions between the two platforms.
+
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+### Project 2 – Snowflake Audio Transcriptions
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+**Objective**
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+Explore Snowflake as an additional audio transcription method to support the Digital Analytics and Data Science teams in evaluating transcription technologies.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+**Implementation**
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+I utilized Snowflake's AI capabilities to transcribe audio recordings and redact personally identifiable information (PII) from the resulting transcriptions.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
+This project provided hands-on experience with AI-assisted data processing, unstructured data, and data privacy considerations.
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+**Project Deliverables**
 
-{% raw %}
+- 1,000 audio transcriptions processed through Snowflake
+- Redacted transcriptions for downstream analysis
 
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
+**Results & Impact**
 
-{% endraw %}
+The transcriptions supported the Digital Analytics and Data Science teams in comparing transcription methods and evaluating potential approaches for future analysis.
+
+---
+
+### Project 3 – Researching Automation Opportunities
+
+**Objective**
+
+Identify potential automation opportunities for the Financial Planning team to reduce manual data collection efforts and improve scalability.
+
+**Implementation**
+
+I collaborated with individuals across business and technical teams to better understand existing processes, stakeholder needs, and technical requirements.
+
+I researched potential solutions, evaluated implementation approaches, and conducted a cost-benefit analysis. I then communicated my findings to Data Engineering leadership.
+
+**Project Deliverables**
+
+- Research on potential automation solutions
+- Cost-benefit analysis
+- Potential implementation approaches
+- Presentation of findings to Data Engineering leadership
+
+**Results & Impact**
+
+This project helped identify potential automation opportunities while strengthening cross-team relationships and translating business needs into potential data engineering initiatives.
+
+---
+
+## Internship Presentation & Deliverables
+
+At the conclusion of my summer internship, I presented my projects, contributions, professional experiences, and key takeaways through an internship capstone presentation.
+
+[View Internship Capstone Presentation (PDF)]({{ '/assets/ProjectFiles/Securian-Intern-Presentation.pdf' | relative_url }})
+
+---
+
+## Professional Development
+
+Beyond developing my technical abilities, my internship provided valuable opportunities to strengthen my interpersonal and professional skills.
+
+Through stakeholder meetings, one-on-one conversations, networking events, shadowing opportunities, and cross-team collaboration, I gained a greater understanding of how technical teams operate within a large organization.
+
+I learned the importance of understanding business needs before developing technical solutions, communicating effectively with individuals from different professional backgrounds, and balancing independent problem-solving with asking thoughtful questions.
+
+## Skills Developed
+
+**Technical Skills**
+
+- Enterprise data engineering
+- SQL development
+- Cloud-based data platforms
+- Database migration
+- AI-assisted data processing
+- Data privacy and redaction
+- Technical documentation
+
+**Professional & Interdisciplinary Skills**
+
+- Stakeholder communication
+- Cross-functional collaboration
+- Business process analysis
+- Cost-benefit analysis
+- Research and critical thinking
+- Time management and prioritization
+- Adaptability
+- Professional networking
