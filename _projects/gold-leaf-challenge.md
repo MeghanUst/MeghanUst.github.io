@@ -11,6 +11,8 @@ related_publications: false
 
 The Gold Leaf Challenge is a senior capstone project developed in collaboration with Minnesota GreenStep Cities & Tribal Nations. Our team (Dat Dinh, Sam Swensson, Meghan Kottke) created an interactive website that allows participating communities, GreenStep staff, and the general public to explore different communities across Minnesota and the sustainable actions.
 
+**Keywords:** Web development, React, data visualization, ArcGIS, sustainability, stakeholder collaboration, software development
+
 ## Project Objective
 
 Sustainability data was primarily maintained in spreadsheets, making it difficult for viewers to explore, compare, and understand community accomplishments. Our goal was to transform this information into an accessible, interactive, and visually engaging web experience.
