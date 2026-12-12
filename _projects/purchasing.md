@@ -14,6 +14,8 @@ Throughout my professional experience as a Purchasing Analyst Student Assistant 
 
 These projects demonstrate my ability to identify organizational needs, solve problems, learn new tools, take initiative, and develop practical solutions that support purchasing operations and team success.
 
+**Keywords:** Data analysis, Microsoft Excel, business operations, process improvement, leadership, professional communication, collaboration
+
 ## Project Objective
 
 The overarching goal of these projects is to improve operational efficiency, support informed decision-making, strengthen team collaboration, and contribute to the common good at the University of St. Thomas.
