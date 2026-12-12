@@ -2,6 +2,7 @@
 layout: page
 title: Friends & Co - Community Outreach
 description: Community outreach, research, data organization, and professional communication supporting older adults across Minnesota.
+img: assets/img/Friends&Co-Banner.png
 importance: 2
 category: "Interdisciplinary/Professional"
 related_publications: false
@@ -11,11 +12,13 @@ related_publications: false
 
 Friends & Co is a nonprofit organization dedicated to fostering meaningful connections, reducing social isolation, and building supportive communities for older adults.
 
-As a Community Outreach Volunteer for Friends & Co through the Business 200 class at St.Thomas, I supported the organization's efforts to expand the reach of its social connection programs across Minnesota.
+As a Community Outreach Volunteer for Friends & Co through my BUSN 200 service-learning course at the University of St. Thomas, I supported the organization's efforts to expand the reach of its social connection programs across Minnesota.
 
 My responsibilities primarily involved researching organizations that serve older adults, collecting and organizing data, communicating with potential community partners, and supporting the Community Outreach Director.
 
 This experience allowed me to apply my organizational and interpersonal skills in a nonprofit environment while contributing to the common good.
+
+**Keywords:** Community outreach, research, data organization, professional communication, initiative, leadership, collaboration, adaptability
 
 ## Objectives
 
@@ -121,7 +124,7 @@ I learned that working independently does not mean working without communication
 
 ## Professional Development
 
-My experience with Friends & Co helped me become more confident working in unfamiliar environments and communicating by sharing Friends & Co resources to beneficaries.
+My experience with Friends & Co helped me become more confident working in unfamiliar environments, communicating with potential community partners, and sharing information about resources available to older adults.
 
 I developed my ability to take initiative, ask meaningful questions, incorporate feedback, and adapt to changing expectations.
 
