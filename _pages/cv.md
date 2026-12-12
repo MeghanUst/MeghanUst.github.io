@@ -10,8 +10,9 @@ description: An overview of my education, professional experience, technical ski
 [Download My Resume (PDF)]({{ '/assets/pdf/Meghan_Kottke_Resume.pdf' | relative_url }})
 
 <iframe
-  src="{{ '/assets/pdf/Meghan-Kottke-Resume.pdf' | relative_url }}"
+  src="{{ '/assets/pdf/Meghan_Kottke_Resume.pdf' | relative_url }}"
   width="100%"
   height="1100px"
-  style="border: none;">
+  style="border: none;"
+  title="Meghan Kottke Resume">
 </iframe>
