@@ -18,6 +18,8 @@ Using Tynker, a block-based programming platform, I supported students as they e
 
 This experience allowed me to apply my computer science knowledge in an educational setting while strengthening my ability to communicate technical concepts to individuals with different levels of programming experience.
 
+**Keywords:** Computer science, block-based programming, Tynker, technical communication, problem-solving, mentorship, adaptability
+
 ## Responsibilities
 
 - Assist students with block-based coding activities and challenges.
