@@ -10,9 +10,13 @@ related_publications: false
 
 ## Experience Overview
 
-While working as a Coding Instructor for a summer program, I helped elementary and middle school students learn about coding and foundational programming skills.
+Osiris Organization is a nonprofit based in Saint Paul, Minnesota, dedicated to expanding access to technology education, digital literacy, and career development opportunities for underserved youth and young adults.
 
-This experience allowed me to apply my computer science knowledge in an educational setting while developing my ability to communicate technical concepts to individuals with limited programming experience.
+While working as a Coding Instructor for Osiris Organization, I helped elementary and middle school students learn about coding and develop basic programming skills through a summer coding program, supporting the organization's mission of making technology education more accessible.
+
+Using Tynker, a block-based programming platform, I supported students as they explored programming concepts, worked through coding challenges, and developed their problem-solving skills.
+
+This experience allowed me to apply my computer science knowledge in an educational setting while strengthening my ability to communicate technical concepts to individuals with different levels of programming experience.
 
 ## Responsibilities
 
