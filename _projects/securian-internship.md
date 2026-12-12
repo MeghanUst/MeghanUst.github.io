@@ -14,6 +14,8 @@ During the summer of 2026, I worked as a Data Engineering Analyst Intern at Secu
 
 Throughout my internship, I contributed to enterprise data engineering initiatives, gained hands-on experience with cloud-based data platforms, and collaborated with individuals across multiple business and technical teams.
 
+**Keywords:** Data engineering, SQL, Snowflake, cloud migration, AI-assisted transcription, automation, cross-functional collaboration
+
 ## Internship Objectives
 
 - Apply my computer science and data science education in a professional environment.
