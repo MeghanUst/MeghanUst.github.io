@@ -1,3 +1,13 @@
+---
+layout: page
+title: Securian Financial - Data Engineering Internship
+description: Enterprise data engineering, cloud migration, AI-assisted transcription, and automation research.
+img: assets/img/Securian-Baner.webp
+importance: 2
+category: Technical
+related_publications: false
+---
+
 ## Internship Overview
 
 During the summer of 2026, I worked as a Data Engineering Analyst Intern at Securian Financial within the Enterprise Data and Analytics department.
