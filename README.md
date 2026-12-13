@@ -14,7 +14,7 @@ technical skills, and interdisciplinary learning.
 
 ## Holistic Signature Work Reflection
 
-*Reflection in progress.*
+_Reflection in progress._
 
 ## Academic Honesty Statement
 
