@@ -26,6 +26,8 @@ latest_posts:
   limit: 3
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+
 Welcome to my portfolio!
 
 I am a soon to be graduate at the University of St. Thomas with interests in computer science, data science, and data engineering. I enjoy exploring the capabilities of technology and data to solve complex problems and develop meaningful solutions.
