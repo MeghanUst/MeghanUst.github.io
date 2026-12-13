@@ -11,3 +11,47 @@ html[data-theme="dark"] {
   --global-theme-color: #C49BE8;
   --global-hover-color: #D8B9F2;
 }
+
+/* Project category headings */
+.projects h2.category {
+  color: var(--global-theme-color);
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.6rem;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--global-theme-color);
+}
+
+/* Project card appearance */
+.projects .card {
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Consistent project banner sizes */
+.projects .card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  background-color: white;
+}
+
+/* Purple divider between image and description */
+.projects .card-body {
+  border-top: 4px solid var(--global-theme-color);
+  padding: 18px;
+}
+
+/* Project card titles */
+.projects .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Project card descriptions */
+.projects .card-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
