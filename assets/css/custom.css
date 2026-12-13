@@ -1,0 +1,13 @@
+/* Custom portfolio theme - Meghan Kottke */
+
+/* Light mode */
+:root {
+  --global-theme-color: #510C76;
+  --global-hover-color: #702082;
+}
+
+/* Dark mode */
+html[data-theme="dark"] {
+  --global-theme-color: #C49BE8;
+  --global-hover-color: #D8B9F2;
+}
