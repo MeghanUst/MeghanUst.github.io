@@ -2,7 +2,7 @@
 layout: page
 title: Purchasing Analyst Projects
 description: Projects combining analytical, interpersonal, and leadership skills with Microsoft tools to solve real-world problems and contribute to the common good at the University of St. Thomas.
-img: assets/img/Purchasing-Card-Photo.png
+img: assets/img/Purchasing-Banner.png
 importance: 1
 category: "Interdisciplinary/Professional"
 related_publications: false
