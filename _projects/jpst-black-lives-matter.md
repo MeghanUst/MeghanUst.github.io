@@ -8,8 +8,6 @@ category: "Interdisciplinary/Professional"
 related_publications: false
 ---
 
-![University of St. Thomas]({{ '/assets/img/Stthomas-Banner.jpg' | relative_url }})
-
 ## Project Overview
 
 As part of my Justice and Peace Studies coursework at the University of St. Thomas, I completed a research project examining the Black Lives Matter (BLM) movement.
