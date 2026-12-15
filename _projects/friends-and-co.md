@@ -2,7 +2,7 @@
 layout: page
 title: Friends & Co - Community Outreach
 description: Community outreach, research, data organization, and professional communication supporting older adults across Minnesota.
-img: assets/img/Friends&Co-Banner.png
+img: assets/img/Friends&Co-Banner.webp
 importance: 2
 category: "Interdisciplinary/Professional"
 related_publications: false
