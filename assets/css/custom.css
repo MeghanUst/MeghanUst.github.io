@@ -55,3 +55,34 @@ html[data-theme="dark"] {
   font-size: 0.95rem;
   line-height: 1.5;
 }
+/* Repository page */
+
+.repository-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.repository-card {
+  border: 1px solid var(--global-divider-color, #dddddd);
+  border-top: 4px solid var(--global-theme-color);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.repository-card h3 {
+  color: var(--global-theme-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.repository-card a {
+  color: var(--global-theme-color);
+  font-weight: 600;
+  margin-top: auto;
+  padding-top: 15px;
+}
