@@ -8,8 +8,6 @@ category: Technical
 related_publications: false
 ---
 
-![University of St. Thomas]({{ '/assets/img/Stthomas-Banner.jpg' | relative_url }})
-
 ## Project Overview
 
 Why St. Thomas? was a final project completed for DASC 400 in collaboration with Amber Kraft.
