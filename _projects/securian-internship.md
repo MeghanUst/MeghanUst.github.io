@@ -2,7 +2,7 @@
 layout: page
 title: Securian Financial - Data Engineering Internship
 description: Enterprise data engineering, cloud migration, AI-assisted transcription, and automation research.
-img: assets/img/Securian-Baner.webp
+img: assets/img/Securian-Banner.jpg
 importance: 2
 category: Technical
 related_publications: false
