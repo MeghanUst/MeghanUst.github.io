@@ -7,41 +7,39 @@ nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 
-## GitHub users
+<div class="repository-grid">
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
+  <div class="repository-card">
+    <h3>Gold Leaf Challenge</h3>
 
----
+    <p>
+      Interactive sustainability website developed in collaboration
+      with Minnesota GreenStep Cities & Tribal Nations as part of
+      my senior capstone project.
+    </p>
 
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
+    <p><strong>Technologies:</strong> React, JavaScript, ArcGIS, Vercel, Git</p>
 
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
+    <a href="https://github.com/MeghanUst/Gold-Leaf-Project-Fall_2026">
+      View GitHub Repository →
+    </a>
   </div>
 
----
+  <div class="repository-card">
+    <h3>Professional Portfolio</h3>
 
-{% endfor %}
-{% endif %}
-{% endif %}
+    <p>
+      Personal portfolio showcasing my computer science, data science,
+      academic projects, leadership, and professional experiences.
+    </p>
 
-{% if site.data.repositories.github_repos %}
+    <p><strong>Technologies:</strong> Jekyll, HTML, CSS, Markdown, GitHub Pages</p>
 
-## GitHub Repositories
+    <a href="https://github.com/MeghanUst/MeghanUst.github.io">
+      View GitHub Repository →
+    </a>
+  </div>
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
 </div>
-{% endif %}
